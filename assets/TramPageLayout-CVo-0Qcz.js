@@ -1,4 +1,4 @@
-import{n as e,r as t,t as n}from"./index-BbKL2FjS.js";var r=e.section`
+import{n as e,r as t,t as n}from"./index-Dbg8D3UN.js";var r=e.section`
   background: var(--color-bg-section);
   padding: 40px 40px 70px;
 
@@ -144,4 +144,21 @@ import{n as e,r as t,t as n}from"./index-BbKL2FjS.js";var r=e.section`
   &:hover {
     color: var(--color-red);
   }
-`,v=n(),y=({title:e,crumb:t,children:n})=>(0,v.jsx)(r,{children:(0,v.jsxs)(i,{children:[(0,v.jsxs)(a,{"aria-label":`Хлебные крошки`,children:[(0,v.jsx)(o,{to:`/`,children:`Главная`}),` / `,(0,v.jsx)(o,{to:`/history`,children:`История`}),` /`,` `,(0,v.jsx)(`span`,{"aria-current":`page`,children:t})]}),(0,v.jsx)(s,{children:e}),n,(0,v.jsx)(_,{to:`/history`,children:`← Вернуться к истории`})]})});export{d as a,h as c,f as i,m as l,u as n,g as o,p as r,c as s,y as t,l as u};
+`,v=e.div`
+  position: relative;
+  width: 75%;
+  aspect-ratio: 16 / 9;
+  margin: 40px 0;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #000;
+
+  iframe,
+  & > div {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+`,y=n(),b=({title:e,crumb:t,children:n})=>(0,y.jsx)(r,{children:(0,y.jsxs)(i,{children:[(0,y.jsxs)(a,{"aria-label":`Хлебные крошки`,children:[(0,y.jsx)(o,{to:`/`,children:`Главная`}),` / `,(0,y.jsx)(o,{to:`/history`,children:`История`}),` /`,` `,(0,y.jsx)(`span`,{"aria-current":`page`,children:t})]}),(0,y.jsx)(s,{children:e}),n,(0,y.jsx)(_,{to:`/history`,children:`← Вернуться к истории`})]})});export{d as a,h as c,v as d,f as i,m as l,u as n,g as o,p as r,c as s,b as t,l as u};
