@@ -6,6 +6,7 @@ import {
   ImageRow,
   Figure,
   FigImg,
+  VideoWrapper
 } from "./TramPage.styled";
 
 import photo1 from "../../assets/petrol-tram-2.webp";
@@ -57,7 +58,18 @@ const PetrolTramPage = () => {
         <li>№ 15 «Никольская слободка — Дарница» (4,202 км)</li>
         <li>№ 16 «Никольская слободка — Бровары» (13,656 км)</li>
       </EventList>
+        <VideoWrapper>
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/L86MuC4gu28"
+          title="Киевский бензотрамвай — видео"
+          loading="lazy"
+          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        />
+      </VideoWrapper>
     </TramPageLayout>
+    
   );
 };
 

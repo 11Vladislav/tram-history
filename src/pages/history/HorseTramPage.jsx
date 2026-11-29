@@ -8,6 +8,7 @@ import {
   FigCaption,
   Split,
   PeopleGrid,
+  VideoWrapper 
 } from "./TramPage.styled";
 
 import photo1 from "../../assets/konka-wide.png";
@@ -111,7 +112,16 @@ const HorseTramPage = () => {
           площадь).
         </li>
       </EventList>
-
+      <VideoWrapper>
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/rVd7S3bLd2E"
+          title="Киевский конный трамвай — видео"
+          loading="lazy"
+          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        />
+      </VideoWrapper>
       <Text>
         Уже после пуска электрического трамвая продолжалось расширение сети
         конки:
@@ -133,7 +143,7 @@ const HorseTramPage = () => {
           <strong>1 (13) февраля 1895 года</strong> введена Шулявско-Владимирская
           линия по Шулявской (Караваевской, ныне ул. гетьмана Скоропадского)
           от Крещатика и ул. Владимирской до Андреевской церкви, но уже в
-          октябре 1895 года здесь пущен электрический трамвай.
+          октябре 1895 года здесь пущен электрический трамвай. В 1896 году конка была ликвидирована на маршрутах, где уже работал электрический трамвай.
         </li>
       </EventList>
 

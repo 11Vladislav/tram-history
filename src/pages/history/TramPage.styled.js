@@ -179,3 +179,23 @@ export const BackLink = styled(Link)`
     color: var(--color-red);
   }
 `;
+
+/* Адаптивная вставка видео 16:9 (подходит и для <iframe>, и для react-youtube) */
+export const VideoWrapper = styled.div`
+  position: relative;
+  width: 75%;
+  aspect-ratio: 16 / 9;
+  margin: 40px 0;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #000;
+
+  iframe,
+  & > div {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+`;
