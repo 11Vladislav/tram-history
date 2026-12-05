@@ -1,4 +1,4 @@
-import{n as e,r as t,t as n}from"./index-Dbg8D3UN.js";var r=e.section`
+import{n as e,r as t,t as n}from"./index-COmtCvXi.js";var r=e.section`
   background: var(--color-bg-section);
   padding: 40px 40px 70px;
 
