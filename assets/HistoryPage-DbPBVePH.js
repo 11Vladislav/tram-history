@@ -1,4 +1,4 @@
-import{a as e,n as t,o as n,r,t as i}from"./index-Cnkj2ZDy.js";import{n as ee,t as a}from"./steam-tram-2-xNz_1odS.js";import{t as te}from"./petrol-tram-DLf5AzSD.js";import{t as ne}from"./styles-B1uU7Tte.js";import{t as o}from"./photos-CfTATaNO.js";import{i as s,r as c,s as l}from"./fa-JGKl7ETg.js";var u=t.section`
+import{a as e,n as t,o as n,r,t as i}from"./index-DcKmYv1l.js";import{n as ee,t as a}from"./steam-tram-2-xNz_1odS.js";import{t as te}from"./petrol-tram-DLf5AzSD.js";import{t as ne}from"./styles-pzJWkC-l.js";import{t as o}from"./photos-CfTATaNO.js";import{i as s,r as c,s as l}from"./fa-BdhCWN02.js";var u=t.section`
   background: url(${`/tram-history/assets/oldpaper-texture-DHFZfLSK.png`}) center / cover no-repeat;
   overflow: hidden;
 `,d=t.div`
