@@ -1,0 +1,1 @@
+var e=`/tram-history/assets/electron-tram-By9AF_LS.jpg`;export{e as t};

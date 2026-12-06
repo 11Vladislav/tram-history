@@ -1,4 +1,4 @@
-import{a as e,n as t,o as n,r,t as i}from"./index-COmtCvXi.js";import{n as ee,t as a}from"./steam-tram-2-xNz_1odS.js";import{t as te}from"./petrol-tram-DLf5AzSD.js";import{t as ne}from"./styles-Bf7sX9Yw.js";import{t as o}from"./photos-BopdsMg5.js";import{i as s,r as c,s as l}from"./fa-BJTvCOOH.js";var u=t.section`
+import{a as e,n as t,o as n,r,t as i}from"./index-Cnkj2ZDy.js";import{n as ee,t as a}from"./steam-tram-2-xNz_1odS.js";import{t as te}from"./petrol-tram-DLf5AzSD.js";import{t as ne}from"./styles-B1uU7Tte.js";import{t as o}from"./photos-CfTATaNO.js";import{i as s,r as c,s as l}from"./fa-JGKl7ETg.js";var u=t.section`
   background: url(${`/tram-history/assets/oldpaper-texture-DHFZfLSK.png`}) center / cover no-repeat;
   overflow: hidden;
 `,d=t.div`
@@ -251,7 +251,7 @@ import{a as e,n as t,o as n,r,t as i}from"./index-COmtCvXi.js";import{n as ee,t 
   height: 200px;
   object-fit: cover;
   margin-top: 20px;
-`,R=[{to:`/history/horse`,title:`Конный трамвай`,image:ee},{to:`/history/steam`,title:`Паровой трамвай`,image:a},{to:`/history/petrol`,title:`Бензотрамвай`,image:te},{to:`/history/electric`,title:`Электрический трамвай`,image:`/tram-history/assets/electric-tram-2-DZ1Vsz1P.webp`}],z=()=>(0,x.jsxs)(P,{children:[(0,x.jsx)(re,{children:`Виды трамвая в Киеве`}),(0,x.jsx)(F,{children:R.map(({to:e,title:t,image:n})=>(0,x.jsx)(`li`,{children:(0,x.jsxs)(I,{to:e,children:[t,(0,x.jsx)(L,{src:n,alt:``})]})},e))})]}),B=t.section`
+`,R=[{to:`/history/horse`,title:`Конный трамвай`,image:ee},{to:`/history/steam`,title:`Паровой трамвай`,image:a},{to:`/history/petrol`,title:`Бензотрамвай`,image:te},{to:`/history/electric`,title:`Электрический трамвай`,image:`/tram-history/assets/electric-tram-2-DZ1Vsz1P.webp`},{to:`/history/high-speed`,title:`Скоростной трамвай`,image:`/tram-history/assets/highspeedtram-1-BqwEfPYy.jpg`}],z=()=>(0,x.jsxs)(P,{children:[(0,x.jsx)(re,{children:`Виды трамвая в Киеве`}),(0,x.jsx)(F,{children:R.map(({to:e,title:t,image:n})=>(0,x.jsx)(`li`,{children:(0,x.jsxs)(I,{to:e,children:[t,(0,x.jsx)(L,{src:n,alt:``})]})},e))})]}),B=t.section`
   background: var(--color-bg-section);
   border-top: 1px solid var(--color-border);
   padding: 80px 40px;
