@@ -9,6 +9,7 @@ const HorseTramPage = lazy(() => import("../pages/history/HorseTramPage"));
 const SteamTramPage = lazy(() => import("../pages/history/SteamTramPage"));
 const PetrolTramPage = lazy(() => import("../pages/history/PetrolTramPage"));
 const ElectricTramPage = lazy(() => import("../pages/history/ElectricTramPage"));
+const HighSpeedTramPage = lazy(() => import("../pages/history/HighSpeedTramPage")); 
 const RollingStockPage = lazy(() => import("../pages/RollingStockPage"));
 const ArchivePage = lazy(() => import("../pages/ArchivePage"));
 const MemoriesPage = lazy(() => import("../pages/MemoriesPage"));
@@ -27,6 +28,7 @@ const AppRoutes = () => {
         <Route path="/history/steam" element={<SteamTramPage />} />
         <Route path="/history/petrol" element={<PetrolTramPage />} />
         <Route path="/history/electric" element={<ElectricTramPage />} />
+        <Route path="/history/high-speed" element={<HighSpeedTramPage />} />
         <Route path="/routes" element={<RoutesPage />} />
         <Route path="/rolling-stock" element={<RollingStockPage />} />
         <Route path="/archive" element={<ArchivePage />} />
