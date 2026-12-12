@@ -10,6 +10,7 @@ import {
 } from "./TramPage.styled";
 
 import photo1 from "../../assets/electron-tram.jpg";
+import photo2 from "../../assets/troy-tram.jpg";
 
 /*
   Тексты правобережной линии — из материалов проекта.
@@ -158,7 +159,7 @@ const HighSpeedTramPage = () => {
       {/* ---------- Левобережная линия ---------- */}
       <section aria-labelledby="line-left">
         <SectionHeading id="line-left">Левобережная линия</SectionHeading>
-
+          <MainImg src={photo2} alt="Трамвай на линии скоростного трамвая в Троещине" />
         <Text>
           Вторая линия скоростного трамвая обслуживает жилой массив Троещина.
           Её строили как более быстрый и доступный вариант на время, пока не

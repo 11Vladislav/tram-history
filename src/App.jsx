@@ -4,6 +4,8 @@ import ScrollToTop from "./components/ScrollToTop/ScrollToTop";
 import AppRoutes from "./routes/AppRoutes";
 
 function App() {
+
+  
   return (
     <>
       <ScrollToTop />
